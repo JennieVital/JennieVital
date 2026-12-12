@@ -38,6 +38,7 @@ I am a passionate IT focused on building high-impact, scalable web applications.
 * **SQL and Relational Databases 101 (IBM)**
 * **Introduction to Critical Infrastructure Protection**
 * **Python 101 for Data Science**
+* **Introduction to Cybersecurity**
 
 ---
 
